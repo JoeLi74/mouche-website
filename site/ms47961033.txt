@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Überprüfungsdatei für Domänen-Eigentümerschaft für Microsoft 365-Position im Website-Root",
+  "Domain": "mouche-app.ch",
+  "Id": "b31ca2cc-ac30-4c67-8c03-97e9e65e4cd2"
+}
