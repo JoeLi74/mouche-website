@@ -223,7 +223,7 @@ export default {
     <p>Dabei können Personendaten in die USA bekanntgegeben werden. Der Bundesrat anerkennt seit dem 15. September 2024 für Unternehmen, die nach dem Swiss-U.S. Data Privacy Framework zertifiziert sind, einen angemessenen Datenschutz. GitHub beruft sich in seiner Datenschutzerklärung auf das Data Privacy Framework und setzt zusätzlich Standardvertragsklauseln ein. Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
 
     <h2>4. Kontakt per E-Mail</h2>
-    <p>Wenn Sie uns eine E-Mail schreiben, bearbeiten wir Ihre Adresse, Ihren Namen und den Inhalt Ihrer Nachricht, um Ihre Anfrage zu beantworten und gegebenenfalls eine Offerte zu erstellen. Die E-Mails werden bei unserem E-Mail-Anbieter <span class="platzhalter">[E-Mail-Anbieter und Land eintragen]</span> gespeichert. Wir bewahren die Korrespondenz so lange auf, wie es für die Anfrage und gesetzliche Aufbewahrungspflichten nötig ist.</p>
+    <p>Wenn Sie uns eine E-Mail schreiben, bearbeiten wir Ihre Adresse, Ihren Namen und den Inhalt Ihrer Nachricht, um Ihre Anfrage zu beantworten und gegebenenfalls eine Offerte zu erstellen. Die E-Mails werden bei unserem E-Mail-Anbieter Hostfactory SA in der Schweiz gespeichert. Wir bewahren die Korrespondenz so lange auf, wie es für die Anfrage und gesetzliche Aufbewahrungspflichten nötig ist.</p>
 
     <h2>5. Keine Cookies, kein Tracking</h2>
     <p>Diese Website setzt keine Cookies, nutzt keinen lokalen Speicher des Browsers und bindet keine Inhalte von Dritten ein (keine externen Schriften, Karten, Videos, Social-Media-Knöpfe oder Analysedienste).</p>

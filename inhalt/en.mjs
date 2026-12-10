@@ -220,7 +220,7 @@ export default {
     <p>Personal data may thereby be disclosed to the USA. Since 15 September 2024 the Swiss Federal Council has recognised an adequate level of data protection for companies certified under the Swiss-U.S. Data Privacy Framework. In its privacy statement GitHub refers to the Data Privacy Framework and additionally uses standard contractual clauses. More information: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub privacy statement</a>.</p>
 
     <h2>4. Contact by e-mail</h2>
-    <p>If you send us an e-mail, we process your address, your name and the content of your message to answer your enquiry and, where applicable, to prepare a quote. E-mails are stored with our e-mail provider <span class="platzhalter">[e-mail provider and country]</span>. We keep the correspondence as long as needed for the enquiry and statutory retention duties.</p>
+    <p>If you send us an e-mail, we process your address, your name and the content of your message to answer your enquiry and, where applicable, to prepare a quote. E-mails are stored with our e-mail provider Hostfactory SA in Switzerland. We keep the correspondence as long as needed for the enquiry and statutory retention duties.</p>
 
     <h2>5. No cookies, no tracking</h2>
     <p>This website sets no cookies, does not use the browser’s local storage and embeds no third-party content (no external fonts, maps, videos, social media buttons or analytics services).</p>
