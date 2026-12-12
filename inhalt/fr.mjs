@@ -13,13 +13,13 @@ export default {
   hinweis: { text: "Mouche est en développement et sera bientôt disponible.", cta: "Être informé", betreff: "Merci de m’informer dès que Mouche est disponible" },
   meta: {
     title: "Mouche · Logiciel pour les tirs, de la passe au classement",
-    description: "Mouche numérise les tirs au pistolet des sociétés suisses : créer les passes, inscrire, saisir les coups au stand, classement en direct, caisse. Fonctionne hors ligne au stand de tir.",
+    description: "Mouche numérise les tirs des sociétés de tir suisses : créer les passes, inscrire, saisir les coups au stand, classement en direct, caisse. Fonctionne hors ligne au stand de tir.",
   },
   nav: { funktionen: "Fonctions", einblick: "Aperçu", verein: "Société test", preise: "Prix", faq: "Questions", kontakt: "Contact", menue: "Menu", label: "Navigation principale", sprache: "Choisir la langue", sprung: "Aller au contenu", start: "Mouche, page d’accueil" },
   hero: {
     eyebrow: "Inscription · Tir · Classement",
     h1: "Chaque coup compte.<br>Mouche compte avec vous.",
-    lead: "Le logiciel pour les tirs des sociétés suisses de tir au pistolet : du plan de tir à l’inscription et à la feuille de stand, jusqu’au classement en direct. Un ordinateur portable au stand suffit, sans Internet.",
+    lead: "Le logiciel pour les tirs des sociétés de tir suisses : du plan de tir à l’inscription et à la feuille de stand, jusqu’au classement en direct. Un ordinateur portable au stand suffit, sans Internet.",
     cta1: "Être informé",
     cta2: "Voir les fonctions",
     marken: ["Hors ligne au stand", "Les données restent à la société", "Interface DE · FR · IT", "Développé dans l’Emmental"],
@@ -166,7 +166,7 @@ export default {
     cta: "Écrire un e-mail",
     betreff: "Demande Mouche",
   },
-  fuss: { claim: "Logiciel pour les tirs des sociétés suisses de tir au pistolet. Inscription, tir, classement.", rechtliches: "Informations légales", impressum: "Mentions légales", datenschutz: "Protection des données", sprache: "Langue", ort: "Rüegsauschachen, Suisse", ohneCookies: "Sans cookies ni pistage." },
+  fuss: { claim: "Logiciel pour les tirs des sociétés de tir suisses. Inscription, tir, classement.", rechtliches: "Informations légales", impressum: "Mentions légales", datenschutz: "Protection des données", sprache: "Langue", ort: "Rüegsauschachen, Suisse", ohneCookies: "Sans cookies ni pistage." },
   notfound: { h1: "Page introuvable", p: "Cette page n’existe pas (ou plus).", cta: "Page d’accueil" },
 
   impressum: {

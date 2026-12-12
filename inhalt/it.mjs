@@ -13,13 +13,13 @@ export default {
   hinweis: { text: "Mouche è in fase di sviluppo e sarà pubblicato a breve.", cta: "Essere avvisati", betreff: "Avvisatemi quando Mouche sarà disponibile" },
   meta: {
     title: "Mouche · Software per i tiri, dal programma alla classifica",
-    description: "Mouche digitalizza i tiri con la pistola delle società svizzere: creare i programmi, iscrivere, registrare i colpi allo stand, classifica in diretta, cassa. Funziona offline allo stand di tiro.",
+    description: "Mouche digitalizza i tiri delle società di tiro svizzere: creare i programmi, iscrivere, registrare i colpi allo stand, classifica in diretta, cassa. Funziona offline allo stand di tiro.",
   },
   nav: { funktionen: "Funzioni", einblick: "Panoramica", verein: "Società test", preise: "Prezzi", faq: "Domande", kontakt: "Contatto", menue: "Menu", label: "Navigazione principale", sprache: "Scegliere la lingua", sprung: "Vai al contenuto", start: "Mouche, pagina iniziale" },
   hero: {
     eyebrow: "Iscrizione · Tiro · Classifica",
     h1: "Ogni colpo conta.<br>Mouche conta con voi.",
-    lead: "Il software per i tiri delle società svizzere di tiro con la pistola: dal piano di tiro all’iscrizione e al foglio di stand, fino alla classifica in diretta. Basta un portatile allo stand, senza Internet.",
+    lead: "Il software per i tiri delle società di tiro svizzere: dal piano di tiro all’iscrizione e al foglio di stand, fino alla classifica in diretta. Basta un portatile allo stand, senza Internet.",
     cta1: "Essere avvisati",
     cta2: "Vedere le funzioni",
     marken: ["Offline allo stand", "I dati restano alla società", "Interfaccia DE · FR · IT", "Sviluppato nell’Emmental"],
@@ -166,7 +166,7 @@ export default {
     cta: "Scrivere un’e-mail",
     betreff: "Richiesta Mouche",
   },
-  fuss: { claim: "Software per i tiri delle società svizzere di tiro con la pistola. Iscrizione, tiro, classifica.", rechtliches: "Note legali", impressum: "Colophon", datenschutz: "Protezione dei dati", sprache: "Lingua", ort: "Rüegsauschachen, Svizzera", ohneCookies: "Senza cookie e senza tracciamento." },
+  fuss: { claim: "Software per i tiri delle società di tiro svizzere. Iscrizione, tiro, classifica.", rechtliches: "Note legali", impressum: "Colophon", datenschutz: "Protezione dei dati", sprache: "Lingua", ort: "Rüegsauschachen, Svizzera", ohneCookies: "Senza cookie e senza tracciamento." },
   notfound: { h1: "Pagina non trovata", p: "Questa pagina non esiste (più).", cta: "Pagina iniziale" },
 
   impressum: {

@@ -18,13 +18,13 @@ export default {
   hinweis: { text: "Mouche ist in Entwicklung und wird bald veröffentlicht.", cta: "Jetzt vormerken lassen", betreff: "Bitte benachrichtigen, sobald Mouche verfügbar ist" },
   meta: {
     title: "Mouche · Software für Schiessanlässe, vom Stich bis zur Rangliste",
-    description: "Mouche digitalisiert Pistolen-Schiessanlässe von Schweizer Vereinen: Stiche generieren, anmelden, Treffer am Stand erfassen, Live-Rangliste, Kasse. Läuft offline im Schützenhaus.",
+    description: "Mouche digitalisiert Schiessanlässe von Schweizer Schützenvereinen: Stiche generieren, anmelden, Treffer am Stand erfassen, Live-Rangliste, Kasse. Läuft offline im Schützenhaus.",
   },
   nav: { funktionen: "Funktionen", einblick: "Einblick", verein: "Testverein", preise: "Preise", faq: "Fragen", kontakt: "Kontakt", menue: "Menü", label: "Hauptnavigation", sprache: "Sprache wählen", sprung: "Zum Inhalt springen", start: "Mouche, zur Startseite" },
   hero: {
     eyebrow: "Anmeldung · Schiessbetrieb · Rangliste",
     h1: "Jeder Schuss zählt.<br>Mouche zählt mit.",
-    lead: "Die Software für Schiessanlässe von Schweizer Pistolenvereinen: vom Stichplan über Anmeldung und Standblatt bis zur Live-Rangliste. Ein Laptop im Schützenhaus genügt, Internet braucht es nicht.",
+    lead: "Die Software für Schiessanlässe von Schweizer Schützenvereinen: vom Stichplan über Anmeldung und Standblatt bis zur Live-Rangliste. Ein Laptop im Schützenhaus genügt, Internet braucht es nicht.",
     cta1: "Jetzt vormerken lassen",
     cta2: "Funktionen ansehen",
     marken: ["Offline am Stand", "Daten bleiben im Verein", "Oberfläche DE · FR · IT", "Entwickelt im Emmental"],
@@ -171,7 +171,7 @@ export default {
     cta: "E-Mail schreiben",
     betreff: "Anfrage Mouche",
   },
-  fuss: { claim: "Software für Schiessanlässe von Schweizer Pistolenvereinen. Anmeldung, Schiessbetrieb, Rangliste.", rechtliches: "Rechtliches", impressum: "Impressum", datenschutz: "Datenschutz", sprache: "Sprache", ort: "Rüegsauschachen, Schweiz", ohneCookies: "Ohne Cookies und ohne Tracking." },
+  fuss: { claim: "Software für Schiessanlässe von Schweizer Schützenvereinen. Anmeldung, Schiessbetrieb, Rangliste.", rechtliches: "Rechtliches", impressum: "Impressum", datenschutz: "Datenschutz", sprache: "Sprache", ort: "Rüegsauschachen, Schweiz", ohneCookies: "Ohne Cookies und ohne Tracking." },
   notfound: { h1: "Seite nicht gefunden", p: "Diese Seite gibt es nicht (mehr).", cta: "Zur Startseite" },
 
   impressum: {
