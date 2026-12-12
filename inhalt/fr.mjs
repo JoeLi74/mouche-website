@@ -24,6 +24,7 @@ export default {
     cta2: "Voir les fonctions",
     marken: ["Hors ligne au stand", "Les données restent à la société", "Interface DE · FR · IT", "Développé dans l’Emmental"],
     live: "Classement en direct",
+    altTv: "Classement en direct de Mouche sur un grand écran au stand de tir, tir d’hiver 25 m.",
     altLaptop: "Classement en direct de Mouche sur l’ordinateur portable, classement individuel tir d’hiver 50 m.",
     altPhone: "Classement en direct de Mouche sur l’iPhone, en français, avec choix de la distance et de la passe.",
   },

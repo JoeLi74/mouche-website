@@ -176,6 +176,7 @@ ${navigation(s, t, "index")}
         <ul class="marken">${h.marken.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>
       </div>
       <div class="geraete">
+        <div class="tv"><div class="schirm">${bild(s, "live-tv", h.altTv, { lazy: false })}</div><div class="fuss" aria-hidden="true"></div></div>
         <div class="laptop"><div class="schirm">${bild(s, "live-laptop", h.altLaptop, { lazy: false })}</div><div class="sockel" aria-hidden="true"></div></div>
         <div class="telefon">${bild(s, iphone, h.altPhone, { lazy: false })}</div>
         <div class="live-marke" aria-hidden="true"><i></i>${esc(h.live)}</div>
