@@ -1,4 +1,4 @@
 Contact: mailto:info@mouche-app.ch
 Expires: 2027-12-31T23:00:00.000Z
-Preferred-Languages: de, fr, it, en
+Preferred-Languages: de, fr, it
 Canonical: https://mouche-app.ch/.well-known/security.txt

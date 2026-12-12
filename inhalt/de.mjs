@@ -157,7 +157,7 @@ export default {
       ["Müssen wir eine App installieren?", "Nein. Mouche läuft im Browser jedes Tablets und Handys. Installiert wird nur der Server auf dem Windows-Laptop, mit einem Installationsprogramm."],
       ["Was passiert, wenn das WLAN ausfällt?", "Die Tablets merken sich erfasste Schüsse und senden sie, sobald die Verbindung zurück ist. Es geht nichts verloren."],
       ["Können wir unsere eigenen Stiche abbilden?", "Ja. Stiche mit Passen, Schusszahlen, Wertungen, Kranzlimiten, Stichgeld, Nachdoppel und Gaben werden frei erfasst. Viele gängige Programme liegen als Vorlage in der Stich-Bibliothek."],
-      ["Welche Sprachen kann Mouche?", "Die App gibt es auf Deutsch, Französisch und Italienisch. Jeder Benutzer wählt seine Sprache selbst, auch der Schütze beim Datenschutz-Hinweis. Diese Website gibt es zusätzlich auf Englisch."],
+      ["Welche Sprachen kann Mouche?", "Die App gibt es auf Deutsch, Französisch und Italienisch. Jeder Benutzer wählt seine Sprache selbst, auch der Schütze beim Datenschutz-Hinweis."],
       ["Wo sind unsere Daten gespeichert?", "Ausschliesslich auf Ihrem Vereinslaptop. Sicherungen legt Mouche automatisch an. Wir haben keinen Zugriff auf Ihre Daten."],
       ["Gelten die Regeln von Swiss Shooting?", "Altersstufen, Waffenkategorien und die Rangierung bei Punktgleichheit folgen den Reglementen des SSV. Abweichende Regeln eines Schiessplans können pro Anlass gewählt werden."],
       ["Wie können wir Mouche ausprobieren?", "Schreiben Sie uns. Wir zeigen Ihnen Mouche gerne an einem Laptop und melden uns, sobald die Free-Version für einen Testanlass bereitsteht."],

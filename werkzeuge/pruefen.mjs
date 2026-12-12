@@ -82,7 +82,7 @@ for (const datei of html) {
 // Sprachvarianten vollständig
 for (const datei of html.filter((x) => !x.endsWith("404.html"))) {
   const s = readFileSync(datei, "utf8");
-  for (const l of ["de", "fr", "it", "en", "x-default"]) if (!s.includes(`hreflang="${l}" href="https://mouche-app.ch/`)) f(datei, `hreflang ${l} fehlt`);
+  for (const l of ["de", "fr", "it", "x-default"]) if (!s.includes(`hreflang="${l}" href="https://mouche-app.ch/`)) f(datei, `hreflang ${l} fehlt`);
 }
 
 // CSS: keine fremden Quellen, kein @import

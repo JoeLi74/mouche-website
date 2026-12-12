@@ -8,7 +8,7 @@ Dieses Repository ist bewusst vom App-Repository (`JoeLi74/mouche`) getrennt: Hi
 
 | Ordner / Datei | Inhalt |
 | --- | --- |
-| `inhalt/de.mjs`, `fr.mjs`, `it.mjs`, `en.mjs` | Alle Texte pro Sprache, inkl. Impressum und Datenschutzerklärung. Betreiber-Angaben und E-Mail stehen in `de.mjs`. |
+| `inhalt/de.mjs`, `fr.mjs`, `it.mjs` (gleiche Sprachen wie die App) | Alle Texte pro Sprache, inkl. Impressum und Datenschutzerklärung. Betreiber-Angaben und E-Mail stehen in `de.mjs`. |
 | `werkzeuge/bauen.mjs` | Baut die Seiten nach `_site/` (nur Node.js, keine Pakete) |
 | `werkzeuge/pruefen.mjs` | Prüft `_site/`: CSP, keine fremden Quellen, kein Skript, Links, Anker, Alternativtexte, hreflang, security.txt, Platzhalter |
 | `site/` | Statische Dateien: Stil, Schriften (OFL), Logos, Bilder (WebP, Beispieldaten), `robots.txt`, `CNAME`, `.well-known/security.txt` |
