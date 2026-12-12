@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const wurzel = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ziel = join(wurzel, "_site");
 const DOMAIN = "https://mouche-app.ch";
-const SPRACHEN = ["de", "fr", "it", "en"];
+const SPRACHEN = ["de", "fr", "it"];
 const SEITEN = ["index", "impressum", "datenschutz"];
 
 const texte = {};

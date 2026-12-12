@@ -152,7 +152,7 @@ export default {
       ["Bisogna installare un’app?", "No. Mouche funziona nel browser di ogni tablet e telefono. Si installa solo il server sul portatile Windows, con un programma d’installazione."],
       ["Cosa succede se il Wi-Fi cade?", "I tablet conservano i colpi registrati e li inviano appena la connessione torna. Non si perde nulla."],
       ["Possiamo riprodurre i nostri programmi?", "Sì. Programmi con serie, numero di colpi, valutazioni, limiti di distinzione, tassa, rachat e premi si registrano liberamente. Molti programmi comuni esistono come modelli nella biblioteca."],
-      ["Quali lingue parla Mouche?", "L’app esiste in tedesco, francese e italiano. Ogni utente sceglie la propria lingua, anche il tiratore per l’informativa sulla protezione dei dati. Questo sito esiste anche in inglese."],
+      ["Quali lingue parla Mouche?", "L’app esiste in tedesco, francese e italiano. Ogni utente sceglie la propria lingua, anche il tiratore per l’informativa sulla protezione dei dati."],
       ["Dove sono salvati i nostri dati?", "Esclusivamente sul portatile della vostra società. Mouche crea backup automatici. Non abbiamo alcun accesso ai vostri dati."],
       ["Valgono le regole della Federazione sportiva svizzera di tiro?", "Categorie d’età, categorie d’arma e classifica in caso di parità seguono i regolamenti della FST. Regole diverse di un piano di tiro si possono scegliere per ogni tiro."],
       ["Come possiamo provare Mouche?", "Scriveteci. Vi mostriamo volentieri Mouche su un portatile e vi ricontattiamo appena la versione Free sarà pronta per un tiro di prova."],
@@ -161,7 +161,7 @@ export default {
   kontakt: {
     eyebrow: "Contatto",
     h2: "Pronti per il prossimo tiro?",
-    p: "Domande, una dimostrazione o un’offerta per la vostra società: scriveteci (in italiano, tedesco, francese o inglese), rispondiamo personalmente.",
+    p: "Domande, una dimostrazione o un’offerta per la vostra società: scriveteci (in italiano, tedesco o francese), rispondiamo personalmente.",
     cta: "Scrivere un’e-mail",
     betreff: "Richiesta Mouche",
   },

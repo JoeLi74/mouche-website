@@ -152,7 +152,7 @@ export default {
       ["Faut-il installer une application ?", "Non. Mouche fonctionne dans le navigateur de chaque tablette et téléphone. Seul le serveur est installé sur l’ordinateur Windows, avec un programme d’installation."],
       ["Que se passe-t-il si le Wi-Fi tombe ?", "Les tablettes gardent les coups saisis et les envoient dès le retour de la connexion. Rien ne se perd."],
       ["Pouvons-nous reproduire nos propres passes ?", "Oui. Passes avec séries, nombre de coups, évaluations, limites de distinction, finance de passe, rachats et prix se saisissent librement. De nombreux programmes courants existent comme modèles dans la bibliothèque."],
-      ["Quelles langues Mouche parle-t-il ?", "L’application existe en allemand, français et italien. Chaque utilisateur choisit sa langue, le tireur aussi pour l’information sur la protection des données. Ce site existe en plus en anglais."],
+      ["Quelles langues Mouche parle-t-il ?", "L’application existe en allemand, français et italien. Chaque utilisateur choisit sa langue, le tireur aussi pour l’information sur la protection des données."],
       ["Où nos données sont-elles enregistrées ?", "Uniquement sur l’ordinateur de votre société. Mouche crée automatiquement des sauvegardes. Nous n’avons aucun accès à vos données."],
       ["Les règles de la Fédération sportive suisse de tir s’appliquent-elles ?", "Catégories d’âge, catégories d’arme et classement en cas d’égalité suivent les règlements de la FST. Des règles différentes d’un plan de tir peuvent être choisies par tir."],
       ["Comment essayer Mouche ?", "Écrivez-nous. Nous vous montrons volontiers Mouche sur un ordinateur et vous recontactons dès que la version Free est prête pour un tir d’essai."],
@@ -161,7 +161,7 @@ export default {
   kontakt: {
     eyebrow: "Contact",
     h2: "Prêts pour le prochain tir ?",
-    p: "Questions, démonstration ou offre pour votre société : écrivez-nous (en allemand, français, italien ou anglais), nous répondons personnellement.",
+    p: "Questions, démonstration ou offre pour votre société : écrivez-nous (en français, allemand ou italien), nous répondons personnellement.",
     cta: "Écrire un e-mail",
     betreff: "Demande Mouche",
   },
