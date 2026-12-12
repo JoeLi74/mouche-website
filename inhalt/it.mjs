@@ -24,6 +24,7 @@ export default {
     cta2: "Vedere le funzioni",
     marken: ["Offline allo stand", "I dati restano alla società", "Interfaccia DE · FR · IT", "Sviluppato nell’Emmental"],
     live: "Classifica in diretta",
+    altTv: "Classifica in diretta di Mouche su un grande schermo allo stand di tiro, tiro invernale 25 m.",
     altLaptop: "Classifica in diretta di Mouche sul portatile, classifica individuale tiro invernale 50 m.",
     altPhone: "Classifica in diretta di Mouche sull’iPhone con scelta di distanza e programma.",
   },

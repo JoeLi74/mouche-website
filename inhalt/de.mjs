@@ -29,6 +29,7 @@ export default {
     cta2: "Funktionen ansehen",
     marken: ["Offline am Stand", "Daten bleiben im Verein", "Oberfläche DE · FR · IT", "Entwickelt im Emmental"],
     live: "Live-Rangliste",
+    altTv: "Live-Rangliste von Mouche auf einem grossen Bildschirm im Schützenhaus, Winterschiessen 25 m.",
     altLaptop: "Live-Rangliste von Mouche auf dem Laptop mit Einzelrangliste Winterschiessen 50 m.",
     altPhone: "Live-Rangliste von Mouche auf dem iPhone mit Auswahl nach Distanz und Stich.",
   },
