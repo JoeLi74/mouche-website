@@ -48,7 +48,7 @@ export default {
     intro: "Mouche est conçu par des tireurs pour des tireurs. Chaque fonction est pensée pour l’agitation du stand : grands boutons, chiffres clairs, peu de clics.",
     extrasLabel: "Autres fonctions",
     karten: [
-      ["stich", "Création des passes", "Assistant pour le tir et les passes, pistolet 25/50 m et fusil 300 m, modèles de la bibliothèque de passes, passes mensuelles et championnat annuel avec plan annuel."],
+      ["stich", "Création des passes", "Assistant pour le tir et les passes, avec un module pour le pistolet 25/50 m et un pour le fusil 300 m, modèles de la bibliothèque de passes, passes mensuelles et championnat annuel avec plan annuel."],
       ["anmeldung", "Inscription et feuille de stand", "Inscrire les tireurs ou les importer depuis la liste des membres et l’inscription en ligne. Feuille de stand avec code QR en A4 ou SIGEL LP202."],
       ["stand", "Tir au stand", "Le secrétaire gère plusieurs cibles sur une tablette, saisit chaque coup et clôture la passe. Corrections uniquement par le chef de stand."],
       ["live", "Classement en direct", "Tireurs et public voient le classement sur leur propre téléphone via code QR, sans connexion, avec mises à jour immédiates."],
@@ -57,7 +57,7 @@ export default {
       ["datenschutz", "Protection des données", "Consentement du tireur sur l’iPhone au bureau, numéro AVS enregistré chiffré, rôles avec PIN propre."],
       ["offline", "Hors ligne au stand", "Un ordinateur portable est serveur et base de données. Si le Wi-Fi tombe, les tablettes gardent les coups et les synchronisent ensuite."],
     ],
-    extras: ["Remise des prix avec confirmation", "Classement de groupes", "Catégories d’âge FST U10 à SV", "Catégories d’arme FST pistolet et fusil", "Égalité selon les coups profonds", "Rachats", "Classement en PDF et CSV", "Rôles et journal", "Sauvegarde automatique", "Licence importable hors ligne", "iPad, Android, iPhone", "Installateur Windows"],
+    extras: ["Remise des prix avec confirmation", "Classement de groupes", "Catégories d’âge FST U10 à SV", "Catégories d’arme FST pistolet et fusil", "Facteur d’arme fusil de sport et d’ordonnance", "Égalité selon les coups profonds", "Rachats", "Classement en PDF et CSV", "Rôles et journal", "Sauvegarde automatique", "Licence importable hors ligne", "iPad, Android, iPhone", "Installateur Windows"],
   },
   einblick: {
     eyebrow: "Aperçu",
@@ -155,7 +155,7 @@ export default {
       ["Pouvons-nous reproduire nos propres passes ?", "Oui. Passes avec séries, nombre de coups, évaluations, limites de distinction, finance de passe, rachats et prix se saisissent librement. De nombreux programmes courants existent comme modèles dans la bibliothèque."],
       ["Quelles langues Mouche parle-t-il ?", "L’application existe en allemand, français et italien. Chaque utilisateur choisit sa langue, le tireur aussi pour l’information sur la protection des données."],
       ["Où nos données sont-elles enregistrées ?", "Uniquement sur l’ordinateur de votre société. Mouche crée automatiquement des sauvegardes. Nous n’avons aucun accès à vos données."],
-      ["Pour quelles distances Mouche est-il conçu ?", "Pour le pistolet 25 m et 50 m et pour le fusil 300 m. Au fusil, Mouche connaît les catégories A (fusil standard et fusil libre), D (mousqueton, Fass 57-03) et E (Fass 90, Fass 57-02), le tir en campagne sur la cible B4 et les cartes-couronne par arme. Les classements peuvent être séparés par catégorie d’arme."],
+      ["Pour quelles distances Mouche est-il conçu ?", "Pour le pistolet 25 m et 50 m et pour le fusil 300 m. Au fusil, Mouche connaît les catégories A (fusil standard et fusil libre), D (mousqueton, Fass 57-03) et E (Fass 90, Fass 57-02), le tir en campagne sur la cible B4 et les cartes-couronne par arme. Les classements peuvent être séparés par catégorie d’arme. Le programme obligatoire suit l’ordonnance du DDPS sur le tir, le tir en campagne et le programme obligatoire se tirent sans groupes. Pistolet et fusil sont des modules séparés : chaque tir appartient à un module, l’ordinateur du bureau gère les deux en parallèle."],
       ["Les règles de la Fédération sportive suisse de tir s’appliquent-elles ?", "Catégories d’âge, catégories d’arme et classement en cas d’égalité suivent les règlements de la FST. Des règles différentes d’un plan de tir peuvent être choisies par tir."],
       ["Comment essayer Mouche ?", "Écrivez-nous. Nous vous montrons volontiers Mouche sur un ordinateur et vous recontactons dès que la version Free est prête pour un tir d’essai."],
     ],
