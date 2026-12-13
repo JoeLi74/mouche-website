@@ -53,7 +53,7 @@ export default {
     intro: "Mouche ist mit Schützen für Schützen gebaut. Jede Funktion ist für die Hektik am Stand gedacht: grosse Schaltflächen, klare Zahlen, wenig Klicks.",
     extrasLabel: "Weitere Funktionen",
     karten: [
-      ["stich", "Stich-Generierung", "Assistent für Anlass und Stiche, Pistole 25/50 m und Gewehr 300 m, Vorlagen aus der Stich-Bibliothek, Monatsstiche und Jahresmeisterschaft mit Jahresplan."],
+      ["stich", "Stich-Generierung", "Assistent für Anlass und Stiche, mit je einem Modul für Pistole 25/50 m und Gewehr 300 m, Vorlagen aus der Stich-Bibliothek, Monatsstiche und Jahresmeisterschaft mit Jahresplan."],
       ["anmeldung", "Anmeldung und Standblatt", "Schützen anmelden oder aus Mitgliederliste und Online-Anmeldung importieren. Standblatt mit QR-Code auf A4 oder SIGEL LP202."],
       ["stand", "Schiessbetrieb", "Der Warner betreut mehrere Scheiben auf einem Tablet, erfasst jeden Schuss und schliesst den Stich ab. Korrekturen nur durch die Standaufsicht."],
       ["live", "Live-Rangliste", "Schützen und Publikum sehen die Rangliste per QR-Code auf dem eigenen Handy, ohne Login, mit sofortigen Updates."],
@@ -62,7 +62,7 @@ export default {
       ["datenschutz", "Datenschutz", "Zustimmung des Schützen am iPhone im Büro, AHV-Nummer verschlüsselt gespeichert, Rollen mit eigener PIN."],
       ["offline", "Offline am Stand", "Ein Laptop ist Server und Datenbank. Fällt das WLAN kurz aus, merken sich die Tablets die Schüsse und gleichen später ab."],
     ],
-    extras: ["Gabenabgabe mit Bestätigung", "Gruppenrangliste", "SSV-Altersstufen U10 bis SV", "Waffenkategorien Pistole und Gewehr nach SSV", "Gleichstand nach Tiefschüssen", "Nachdoppel", "Rangliste als PDF und CSV", "Rollen und Protokoll", "Automatische Sicherung", "Lizenz offline einspielbar", "iPad, Android, iPhone", "Windows-Installer"],
+    extras: ["Gabenabgabe mit Bestätigung", "Gruppenrangliste", "SSV-Altersstufen U10 bis SV", "Waffenkategorien Pistole und Gewehr nach SSV", "Waffenfaktor für Sport- und Ordonnanzgewehr", "Gleichstand nach Tiefschüssen", "Nachdoppel", "Rangliste als PDF und CSV", "Rollen und Protokoll", "Automatische Sicherung", "Lizenz offline einspielbar", "iPad, Android, iPhone", "Windows-Installer"],
   },
   einblick: {
     eyebrow: "Einblick",
@@ -160,7 +160,7 @@ export default {
       ["Können wir unsere eigenen Stiche abbilden?", "Ja. Stiche mit Passen, Schusszahlen, Wertungen, Kranzlimiten, Stichgeld, Nachdoppel und Gaben werden frei erfasst. Viele gängige Programme liegen als Vorlage in der Stich-Bibliothek."],
       ["Welche Sprachen kann Mouche?", "Die App gibt es auf Deutsch, Französisch und Italienisch. Jeder Benutzer wählt seine Sprache selbst, auch der Schütze beim Datenschutz-Hinweis."],
       ["Wo sind unsere Daten gespeichert?", "Ausschliesslich auf Ihrem Vereinslaptop. Sicherungen legt Mouche automatisch an. Wir haben keinen Zugriff auf Ihre Daten."],
-      ["Für welche Distanzen ist Mouche gedacht?", "Für Pistole 25 m und 50 m und für Gewehr 300 m. Beim Gewehr kennt Mouche die Kategorien A (Standard- und Freigewehr), D (Karabiner, Stgw 57-03) und E (Stgw 90, Stgw 57-02), das Feldschiessen auf der Feldscheibe B4 und Kranzkarten je Sportgerät. Ranglisten lassen sich je Waffenkategorie getrennt führen."],
+      ["Für welche Distanzen ist Mouche gedacht?", "Für Pistole 25 m und 50 m und für Gewehr 300 m. Beim Gewehr kennt Mouche die Kategorien A (Standard- und Freigewehr), D (Karabiner, Stgw 57-03) und E (Stgw 90, Stgw 57-02), das Feldschiessen auf der Feldscheibe B4 und Kranzkarten je Sportgerät. Ranglisten lassen sich je Waffenkategorie getrennt führen. Das obligatorische Programm folgt der Schiessverordnung des VBS, Feldschiessen und OP laufen ohne Gruppen. Pistole und Gewehr sind getrennte Module: Jeder Anlass gehört zu einem Modul, der Laptop im Büro führt beide nebeneinander."],
       ["Gelten die Regeln von Swiss Shooting?", "Altersstufen, Waffenkategorien und die Rangierung bei Punktgleichheit folgen den Reglementen des SSV. Abweichende Regeln eines Schiessplans können pro Anlass gewählt werden."],
       ["Wie können wir Mouche ausprobieren?", "Schreiben Sie uns. Wir zeigen Ihnen Mouche gerne an einem Laptop und melden uns, sobald die Free-Version für einen Testanlass bereitsteht."],
     ],
