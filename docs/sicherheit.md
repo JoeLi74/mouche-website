@@ -2,7 +2,7 @@
 
 Prüfung nach OWASP Top 10 (2025) am 10.12.2026, gemäss Projektregel: Lücken beheben, Nutzbarkeit geht vor.
 
-Die Website ist rein statisch: kein JavaScript, keine Formulare, keine Cookies, keine Anmeldung, keine Daten von Besuchern ausser den Server-Protokollen von GitHub. Die Angriffsfläche ist dadurch sehr klein.
+Die Website ist rein statisch: keine Formulare, keine Cookies, keine Anmeldung. Einziges Skript ist die eigene Besucherzählung `assets/zaehlen.js` (seit 27.12.2026, siehe [Zugriffsmessung](zugriffsmessung.md)). Die Angriffsfläche ist dadurch sehr klein.
 
 ## Durchgeführte Scans
 
@@ -22,12 +22,13 @@ Die eigene Prüfung und der Secret-Scan laufen bei jedem Pull Request und vor je
 Keine geschützten Bereiche. Veröffentlicht wird nur der Inhalt von `_site/`, ausschliesslich aus `main` über GitHub Actions. Empfehlung an Joern: Branch-Schutz für `main` (nur über Pull Request).
 
 ## A02 Security Misconfiguration
-- Content-Security-Policy per `<meta>` als erstes Element im Kopf: `default-src 'none'`, nur eigene Bilder, Stile, Schriften; kein Skript, `base-uri 'none'`, `form-action 'none'`, `upgrade-insecure-requests`.
+- Content-Security-Policy per `<meta>` als erstes Element im Kopf: `default-src 'none'`, nur eigene Bilder, Stile, Schriften und Skripte (`script-src 'self'`, kein Inline-Code); Verbindungen nur zu `https://mouche-app.goatcounter.com`; `base-uri 'none'`, `form-action 'none'`, `upgrade-insecure-requests`.
 - `Referrer-Policy: no-referrer` per `<meta>`; externe Links mit `rel="noopener noreferrer"`.
 - HTTPS über GitHub Pages erzwingen (Einstellung «Enforce HTTPS», siehe [Domain einrichten](domain-einrichten.md)).
 - **Grenze von GitHub Pages:** eigene HTTP-Kopfzeilen sind nicht möglich. Darum fehlen `Strict-Transport-Security`, `X-Frame-Options`/`frame-ancestors` (in `<meta>` wirkungslos) und `Permissions-Policy`. Bewertung: Die Seite hat keine Aktionen, die per Clickjacking ausgelöst werden könnten, und keine Sitzungen; HTTPS wird per Weiterleitung erzwungen. Restrisiko gering, bewusst akzeptiert. Alternative, falls später gewünscht: Cloudflare (Gratis-Plan) als Proxy vor GitHub Pages mit Transform Rules für diese Kopfzeilen. Nicht umgesetzt, weil es einen weiteren Dienst und Datenfluss (Datenschutzerklärung) brächte.
 
 ## A03 Software Supply Chain Failures
+- Zählskript selbst geschrieben und selbst ausgeliefert, nicht `count.js` von GoatCounter geladen: Ein Vorfall beim Anbieter kann keinen Code auf die Website bringen.
 - Keine npm-Abhängigkeiten, keine CDNs, Schriften lokal (OFL).
 - GitHub Actions auf Commit-SHA festgelegt (checkout v7.0.1, configure-pages v6.0.0, upload-pages-artifact v5.0.0, deploy-pages v5.0.1); Dependabot meldet monatlich neue Versionen.
 - gitleaks wird in CI mit geprüfter SHA-256-Prüfsumme geladen.
@@ -36,10 +37,10 @@ Keine geschützten Bereiche. Veröffentlicht wird nur der Inhalt von `_site/`, a
 TLS-Zertifikat von GitHub Pages (Let’s Encrypt), HTTPS erzwungen, `upgrade-insecure-requests`. Keine eigenen Geheimnisse im Repository (gitleaks).
 
 ## A05 Injection
-Kein JavaScript, keine Eingaben. Beim Bauen werden alle Texte HTML-maskiert (`esc`), Betreffzeilen in `mailto:` mit `encodeURIComponent`. Einzige Ausnahme: strukturierte Daten als `application/ld+json` (wird nicht ausgeführt, aus `JSON.stringify`).
+Keine Eingaben. Das Zählskript schreibt nichts in die Seite; `?ref=` wird nur übernommen, wenn es `[a-z0-9-]{1,30}` entspricht, und alle Werte werden URL-kodiert. Beim Bauen werden alle Texte HTML-maskiert (`esc`), Betreffzeilen in `mailto:` mit `encodeURIComponent`. Einzige Ausnahme: strukturierte Daten als `application/ld+json` (wird nicht ausgeführt, aus `JSON.stringify`).
 
 ## A06 Insecure Design
-Datensparsam: keine Formulare, kein Tracking, keine Cookies, kein lokaler Speicher. Kontakt nur per E-Mail.
+Datensparsam: keine Formulare, keine Cookies, kein lokaler Speicher. Die Zählung überträgt keine Kennung, von verweisenden Seiten nur die Domain, und achtet auf Do Not Track und Global Privacy Control. Kontakt nur per E-Mail.
 
 ## A07 Authentication Failures
 Keine Anmeldung auf der Website. Schutz liegt beim GitHub-Konto: Empfehlung 2FA (Passkey) und Domain-Verifizierung in GitHub, damit niemand mouche-app.ch mit einem anderen Repository übernehmen kann.

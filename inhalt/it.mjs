@@ -1,7 +1,7 @@
 // Italiano. Termini tecnici secondo docs/SPRACHEN.md dell'applicazione.
 import de from "./de.mjs";
 const { email, betreiber } = de;
-const STAND = "10 dicembre 2026";
+const STAND = "27 dicembre 2026";
 
 export default {
   htmlLang: "it-CH",
@@ -126,7 +126,7 @@ export default {
       ["Consenso digitale", "Il tiratore conferma lui stesso l’informativa sulla protezione dei dati sull’iPhone, in italiano, tedesco o francese."],
       ["Ruoli con PIN", "Ufficio, segretario, capo stand, premi e admin hanno accessi propri. Ogni modifica viene protocollata."],
       ["Verificato secondo OWASP Top 10", "Ogni nuova versione è verificata secondo l’OWASP Top 10. Le lacune trovate vengono corrette senza complicare il lavoro allo stand."],
-      ["Questo sito senza tracciamento", "Nessun cookie, nessuna analisi, nessun font esterno. Tutto viene caricato da mouche-app.ch."],
+      ["Questo sito senza cookie", "Nessun cookie, nessuna pubblicità, nessun font esterno. Le visite sono contate solo in forma anonima, senza profili."],
     ],
   },
   preise: {
@@ -167,7 +167,7 @@ export default {
     cta: "Scrivere un’e-mail",
     betreff: "Richiesta Mouche",
   },
-  fuss: { claim: "Software per i tiri delle società di tiro svizzere. Iscrizione, tiro, classifica.", rechtliches: "Note legali", impressum: "Colophon", datenschutz: "Protezione dei dati", sprache: "Lingua", ort: "Rüegsauschachen, Svizzera", ohneCookies: "Senza cookie e senza tracciamento." },
+  fuss: { claim: "Software per i tiri delle società di tiro svizzere. Iscrizione, tiro, classifica.", rechtliches: "Note legali", impressum: "Colophon", datenschutz: "Protezione dei dati", sprache: "Lingua", ort: "Rüegsauschachen, Svizzera", ohneCookies: "Senza cookie, visite contate in forma anonima." },
   notfound: { h1: "Pagina non trovata", p: "Questa pagina non esiste (più).", cta: "Pagina iniziale" },
 
   impressum: {
@@ -211,9 +211,10 @@ export default {
 
     <h2>2. L’essenziale in breve</h2>
     <ul>
-      <li>Nessun cookie, nessun tracciamento, nessun servizio di analisi o pubblicità.</li>
+      <li>Nessun cookie, nessun servizio di pubblicità, nessun profilo dei visitatori.</li>
+      <li>Le visite sono contate in forma anonima con GoatCounter (vedi cifra 5).</li>
       <li>Nessun modulo: contatto solo per e-mail.</li>
-      <li>Font, immagini e stili sono caricati esclusivamente da mouche-app.ch, mai da terzi.</li>
+      <li>Font, immagini, stili e script sono caricati esclusivamente da mouche-app.ch, mai da terzi.</li>
       <li>L’hosting genera protocolli del server tecnicamente necessari (vedi cifra 3).</li>
     </ul>
 
@@ -224,8 +225,10 @@ export default {
     <h2>4. Contatto per e-mail</h2>
     <p>Se ci scrivete un’e-mail, trattiamo il vostro indirizzo, il vostro nome e il contenuto del messaggio per rispondere alla richiesta ed eventualmente allestire un’offerta. Le e-mail sono salvate in una casella Microsoft 365, ottenuta tramite Hostfactory SA (Microsoft Ireland Operations Ltd., dati conservati in centri di calcolo in Svizzera). Conserviamo la corrispondenza per il tempo necessario alla richiesta e agli obblighi legali di conservazione.</p>
 
-    <h2>5. Nessun cookie, nessun tracciamento</h2>
-    <p>Questo sito non imposta cookie, non usa la memoria locale del browser e non integra contenuti di terzi (nessun font esterno, mappe, video, pulsanti social o servizi di analisi).</p>
+    <h2>5. Nessun cookie, conteggio anonimo delle visite</h2>
+    <p>Questo sito non imposta cookie, non usa la memoria locale del browser e non integra contenuti di terzi (nessun font esterno, mappe, video o pulsanti social).</p>
+    <p>Per capire come viene usato il sito contiamo le visite con <strong>GoatCounter</strong>, un servizio di Martin Tournoij (Irlanda), gestito su server di Hetzner Online GmbH in Germania e Finlandia. Il vostro browser trasmette la pagina visitata, il dominio del sito di provenienza o una sigla contenuta nel link (p. es. di un volantino), la larghezza dello schermo, quali sezioni della pagina iniziale vengono visualizzate e se viene cliccato un link e-mail. Come per ogni connessione, il servizio vede inoltre l’indirizzo IP, il browser, il sistema operativo e la lingua.</p>
+    <p>Secondo GoatCounter l’indirizzo IP non viene salvato. Serve solo a determinare approssimativamente il Paese o la regione e a riconoscere più accessi come un’unica visita, nella memoria di lavoro e per al massimo otto ore. Vediamo solo cifre aggregate e non possiamo identificarvi. Se il vostro browser invia «Do Not Track» o «Global Privacy Control», non viene contato nulla. Maggiori informazioni: <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer">informazioni di GoatCounter sulla protezione dei dati</a>.</p>
 
     <h2>6. Il software Mouche</h2>
     <p>Questa dichiarazione riguarda solo il sito web. Il software Mouche funziona localmente su un apparecchio della rispettiva società. La società è responsabile dei dati dei tiratori e delle tiratrici trattati in esso. Non vi abbiamo alcun accesso.</p>
@@ -235,7 +238,7 @@ export default {
     <p>Potete inoltre presentare reclamo all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT), Feldeggweg 1, 3003 Berna, <a href="https://www.edoeb.admin.ch/it" rel="noopener noreferrer">www.edoeb.admin.ch</a>.</p>
 
     <h2>8. Indicazioni per persone nell’UE e nello SEE</h2>
-    <p>Nella misura in cui si applica il RGPD, il trattamento dei protocolli del server si basa sul nostro legittimo interesse a un funzionamento sicuro e stabile del sito (art. 6 par. 1 lett. f RGPD) e il trattamento delle vostre e-mail sulla risposta alla richiesta o su misure precontrattuali (art. 6 par. 1 lett. b e f RGPD). Disponete dei diritti degli art. 15–21 RGPD, in particolare accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Potete presentare reclamo a un’autorità di controllo del vostro Stato di residenza.</p>
+    <p>Nella misura in cui si applica il RGPD, il trattamento dei protocolli del server si basa sul nostro legittimo interesse a un funzionamento sicuro e stabile del sito, il conteggio anonimo delle visite sul nostro legittimo interesse a migliorare il sito (in entrambi i casi art. 6 par. 1 lett. f RGPD) e il trattamento delle vostre e-mail sulla risposta alla richiesta o su misure precontrattuali (art. 6 par. 1 lett. b e f RGPD). Disponete dei diritti degli art. 15–21 RGPD, in particolare accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Potete presentare reclamo a un’autorità di controllo del vostro Stato di residenza.</p>
 
     <h2>9. Modifiche</h2>
     <p>Adeguiamo questa dichiarazione quando il sito o la situazione giuridica cambiano. Fa fede la versione qui pubblicata.</p>

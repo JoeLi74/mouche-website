@@ -46,7 +46,7 @@ const SYMBOLE = {
 const HAKEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>';
 
 // ---------- Rahmen ----------
-const CSP = "default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests";
+const CSP = "default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'; connect-src https://mouche-app.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests";
 
 function kopf(s, t, seite, titel, beschreibung, robots = "index,follow") {
   const p = praefix(s);
@@ -81,7 +81,8 @@ function kopf(s, t, seite, titel, beschreibung, robots = "index,follow") {
   <link rel="apple-touch-icon" href="${p}assets/logo/apple-touch-icon.png">
   <link rel="manifest" href="${p}site.webmanifest">
   <link rel="preload" href="${p}assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${p}assets/stil.css">`;
+  <link rel="stylesheet" href="${p}assets/stil.css">
+  <script src="${p}assets/zaehlen.js" defer></script>`;
 }
 
 function navigation(s, t, seite) {

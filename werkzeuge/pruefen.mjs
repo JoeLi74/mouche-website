@@ -23,7 +23,9 @@ for (const datei of html) {
   if (!csp) f(datei, "Content-Security-Policy fehlt");
   else {
     for (const teil of ["default-src 'none'", "base-uri 'none'", "form-action 'none'"]) if (!csp[1].includes(teil)) f(datei, `CSP ohne ${teil}`);
-    if (/unsafe-inline|unsafe-eval|\*|https?:/.test(csp[1])) f(datei, "CSP erlaubt unsichere oder fremde Quellen");
+    // Einzige erlaubte fremde Adresse: der Zähler, und nur als Ziel von connect-src
+    const eigene = csp[1].replace("connect-src https://mouche-app.goatcounter.com;", "");
+    if (/unsafe-inline|unsafe-eval|\*|https?:/.test(eigene)) f(datei, "CSP erlaubt unsichere oder fremde Quellen");
     if (s.indexOf(csp[0]) > s.indexOf("<title>")) f(datei, "CSP muss vor allen anderen Elementen im <head> stehen");
   }
   if (!/<meta name="referrer" content="(no-referrer|strict-origin[^"]*)">/.test(s)) f(datei, "Referrer-Policy fehlt");
@@ -34,7 +36,7 @@ for (const datei of html) {
   if (h1 !== 1) f(datei, `genau ein <h1> erwartet, gefunden ${h1}`);
 
   // Kein ausführbarer Code, keine Inline-Stile, keine Ereignis-Attribute
-  for (const m of s.matchAll(/<script\b([^>]*)>/g)) if (!/type="application\/ld\+json"/.test(m[1])) f(datei, "ausführbares <script> gefunden");
+  for (const m of s.matchAll(/<script\b([^>]*)>/g)) if (!/type="application\/ld\+json"/.test(m[1]) && !/^ src="(\/|\.\.\/)?assets\/zaehlen\.js" defer$/.test(m[1])) f(datei, "fremdes oder eingebettetes <script> gefunden");
   if (/\sstyle="/.test(s)) f(datei, "Inline-Stil (style=) wird von der CSP blockiert");
   if (/<style[\s>]/.test(s)) f(datei, "<style>-Block wird von der CSP blockiert");
   if (/\son[a-z]+="/i.test(s)) f(datei, "Ereignis-Attribut (on…=) gefunden");

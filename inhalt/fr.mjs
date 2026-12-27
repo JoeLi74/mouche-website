@@ -1,7 +1,7 @@
 // Français. Termes métier selon docs/SPRACHEN.md de l'application.
 import de from "./de.mjs";
 const { email, betreiber } = de;
-const STAND = "10 décembre 2026";
+const STAND = "27 décembre 2026";
 
 export default {
   htmlLang: "fr-CH",
@@ -126,7 +126,7 @@ export default {
       ["Consentement numérique", "Le tireur confirme lui-même l’information sur la protection des données sur l’iPhone, en français, allemand ou italien."],
       ["Rôles avec PIN", "Bureau, secrétaire, chef de stand, prix et admin ont des accès propres. Chaque modification est journalisée."],
       ["Vérifié selon l’OWASP Top 10", "Chaque nouvelle version est vérifiée selon l’OWASP Top 10. Les failles trouvées sont corrigées sans compliquer le travail au stand."],
-      ["Ce site sans pistage", "Pas de cookies, pas d’analyse, pas de polices externes. Tout est chargé depuis mouche-app.ch."],
+      ["Ce site sans cookies", "Pas de cookies, pas de publicité, pas de polices externes. Les visites sont comptées de façon anonyme, sans profils."],
     ],
   },
   preise: {
@@ -167,7 +167,7 @@ export default {
     cta: "Écrire un e-mail",
     betreff: "Demande Mouche",
   },
-  fuss: { claim: "Logiciel pour les tirs des sociétés de tir suisses. Inscription, tir, classement.", rechtliches: "Informations légales", impressum: "Mentions légales", datenschutz: "Protection des données", sprache: "Langue", ort: "Rüegsauschachen, Suisse", ohneCookies: "Sans cookies ni pistage." },
+  fuss: { claim: "Logiciel pour les tirs des sociétés de tir suisses. Inscription, tir, classement.", rechtliches: "Informations légales", impressum: "Mentions légales", datenschutz: "Protection des données", sprache: "Langue", ort: "Rüegsauschachen, Suisse", ohneCookies: "Sans cookies, visites comptées de façon anonyme." },
   notfound: { h1: "Page introuvable", p: "Cette page n’existe pas (ou plus).", cta: "Page d’accueil" },
 
   impressum: {
@@ -211,9 +211,10 @@ export default {
 
     <h2>2. L’essentiel en bref</h2>
     <ul>
-      <li>Pas de cookies, pas de pistage, aucun service d’analyse ni de publicité.</li>
+      <li>Pas de cookies, aucun service de publicité, aucun profil de visiteurs.</li>
+      <li>Les visites sont comptées de façon anonyme avec GoatCounter (voir chiffre 5).</li>
       <li>Pas de formulaires : contact uniquement par e-mail.</li>
-      <li>Polices, images et styles sont chargés uniquement depuis mouche-app.ch, jamais depuis des tiers.</li>
+      <li>Polices, images, styles et scripts sont chargés uniquement depuis mouche-app.ch, jamais depuis des tiers.</li>
       <li>L’hébergement génère des journaux de serveur techniquement nécessaires (voir chiffre 3).</li>
     </ul>
 
@@ -224,8 +225,10 @@ export default {
     <h2>4. Contact par e-mail</h2>
     <p>Si vous nous écrivez un e-mail, nous traitons votre adresse, votre nom et le contenu de votre message afin de répondre à votre demande et, le cas échéant, d’établir une offre. Les e-mails sont enregistrés dans une boîte aux lettres Microsoft 365, obtenue via Hostfactory SA (Microsoft Ireland Operations Ltd., données stockées dans des centres de calcul en Suisse). Nous conservons la correspondance aussi longtemps que nécessaire pour la demande et les obligations légales de conservation.</p>
 
-    <h2>5. Pas de cookies, pas de pistage</h2>
-    <p>Ce site ne dépose aucun cookie, n’utilise pas le stockage local du navigateur et n’intègre aucun contenu de tiers (pas de polices externes, cartes, vidéos, boutons de réseaux sociaux ni services d’analyse).</p>
+    <h2>5. Pas de cookies, comptage anonyme des visites</h2>
+    <p>Ce site ne dépose aucun cookie, n’utilise pas le stockage local du navigateur et n’intègre aucun contenu de tiers (pas de polices externes, cartes, vidéos ni boutons de réseaux sociaux).</p>
+    <p>Pour savoir comment le site est utilisé, nous comptons les visites avec <strong>GoatCounter</strong>, un service de Martin Tournoij (Irlande), exploité sur des serveurs de Hetzner Online GmbH en Allemagne et en Finlande. Votre navigateur transmet la page consultée, le domaine du site d’origine ou un code contenu dans le lien (p. ex. d’un dépliant), la largeur de l’écran, les sections de la page d’accueil affichées et le fait qu’un lien e-mail a été cliqué. Comme pour toute connexion, le service voit aussi l’adresse IP, le navigateur, le système d’exploitation et la langue.</p>
+    <p>Selon GoatCounter, l’adresse IP n’est pas enregistrée. Elle sert uniquement à déterminer approximativement le pays ou la région et à reconnaître, en mémoire vive et pendant huit heures au maximum, plusieurs consultations comme une seule visite. Nous ne voyons que des chiffres agrégés et ne pouvons pas vous identifier. Si votre navigateur envoie « Do Not Track » ou « Global Privacy Control », rien n’est compté. Plus d’informations : <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer">informations de GoatCounter sur la protection des données</a>.</p>
 
     <h2>6. Le logiciel Mouche</h2>
     <p>Cette déclaration concerne uniquement le site web. Le logiciel Mouche fonctionne localement sur un appareil de la société concernée. La société est responsable des données des tireuses et tireurs qui y sont traitées. Nous n’y avons aucun accès.</p>
@@ -235,7 +238,7 @@ export default {
     <p>Vous pouvez en outre déposer une plainte auprès du Préposé fédéral à la protection des données et à la transparence (PFPDT), Feldeggweg 1, 3003 Berne, <a href="https://www.edoeb.admin.ch/fr" rel="noopener noreferrer">www.edoeb.admin.ch</a>.</p>
 
     <h2>8. Indications pour les personnes dans l’UE et l’EEE</h2>
-    <p>Dans la mesure où le RGPD s’applique, le traitement des journaux de serveur repose sur notre intérêt légitime à une exploitation sûre et stable du site (art. 6, par. 1, let. f RGPD) et le traitement de vos e-mails sur la réponse à votre demande ou sur des mesures précontractuelles (art. 6, par. 1, let. b et f RGPD). Vous disposez des droits prévus aux art. 15 à 21 RGPD, notamment accès, rectification, effacement, limitation, portabilité et opposition. Vous pouvez déposer une plainte auprès d’une autorité de contrôle de votre État de résidence.</p>
+    <p>Dans la mesure où le RGPD s’applique, le traitement des journaux de serveur repose sur notre intérêt légitime à une exploitation sûre et stable du site, le comptage anonyme des visites sur notre intérêt légitime à améliorer le site (art. 6, par. 1, let. f RGPD dans les deux cas) et le traitement de vos e-mails sur la réponse à votre demande ou sur des mesures précontractuelles (art. 6, par. 1, let. b et f RGPD). Vous disposez des droits prévus aux art. 15 à 21 RGPD, notamment accès, rectification, effacement, limitation, portabilité et opposition. Vous pouvez déposer une plainte auprès d’une autorité de contrôle de votre État de résidence.</p>
 
     <h2>9. Modifications</h2>
     <p>Nous adaptons cette déclaration lorsque le site ou la situation juridique change. La version publiée ici fait foi.</p>

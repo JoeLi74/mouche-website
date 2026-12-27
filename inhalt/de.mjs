@@ -6,7 +6,7 @@ const betreiber = {
   ort: "3415 Rüegsauschachen",
   land: "Schweiz",
 };
-const STAND = "10. Dezember 2026";
+const STAND = "27. Dezember 2026";
 
 export default {
   htmlLang: "de-CH",
@@ -131,7 +131,7 @@ export default {
       ["Zustimmung digital", "Der Schütze bestätigt den Datenschutz-Hinweis selbst am iPhone, auf Deutsch, Französisch oder Italienisch."],
       ["Rollen mit PIN", "Büro, Warner, Standaufsicht, Gaben und Admin haben eigene Zugänge. Jede Änderung wird protokolliert."],
       ["Geprüft nach OWASP Top 10", "Jede neue Version wird gegen die OWASP Top 10 geprüft. Gefundene Lücken werden behoben, ohne den Betrieb am Stand zu erschweren."],
-      ["Diese Website ohne Tracking", "Keine Cookies, keine Analyse, keine fremden Schriften. Alles wird von mouche-app.ch selbst geladen."],
+      ["Diese Website ohne Cookies", "Keine Cookies, keine Werbung, keine fremden Schriften. Besuche werden nur anonym gezählt, ohne Profile."],
     ],
   },
   preise: {
@@ -172,7 +172,7 @@ export default {
     cta: "E-Mail schreiben",
     betreff: "Anfrage Mouche",
   },
-  fuss: { claim: "Software für Schiessanlässe von Schweizer Schützenvereinen. Anmeldung, Schiessbetrieb, Rangliste.", rechtliches: "Rechtliches", impressum: "Impressum", datenschutz: "Datenschutz", sprache: "Sprache", ort: "Rüegsauschachen, Schweiz", ohneCookies: "Ohne Cookies und ohne Tracking." },
+  fuss: { claim: "Software für Schiessanlässe von Schweizer Schützenvereinen. Anmeldung, Schiessbetrieb, Rangliste.", rechtliches: "Rechtliches", impressum: "Impressum", datenschutz: "Datenschutz", sprache: "Sprache", ort: "Rüegsauschachen, Schweiz", ohneCookies: "Ohne Cookies, Besuche nur anonym gezählt." },
   notfound: { h1: "Seite nicht gefunden", p: "Diese Seite gibt es nicht (mehr).", cta: "Zur Startseite" },
 
   impressum: {
@@ -214,9 +214,10 @@ export default {
 
     <h2>2. Das Wichtigste in Kürze</h2>
     <ul>
-      <li>Keine Cookies, kein Tracking, keine Analyse- oder Werbedienste.</li>
+      <li>Keine Cookies, keine Werbedienste, keine Besucherprofile.</li>
+      <li>Besuche werden mit GoatCounter anonym gezählt (siehe Ziffer 5).</li>
       <li>Keine Formulare: Kontakt nur per E-Mail.</li>
-      <li>Schriften, Bilder und Stile werden ausschliesslich von mouche-app.ch geladen, nicht von Dritten.</li>
+      <li>Schriften, Bilder, Stile und Skripte werden ausschliesslich von mouche-app.ch geladen, nicht von Dritten.</li>
       <li>Beim Hosting fallen technisch notwendige Server-Protokolle an (siehe Ziffer 3).</li>
     </ul>
 
@@ -227,8 +228,10 @@ export default {
     <h2>4. Kontakt per E-Mail</h2>
     <p>Wenn Sie uns eine E-Mail schreiben, bearbeiten wir Ihre Adresse, Ihren Namen und den Inhalt Ihrer Nachricht, um Ihre Anfrage zu beantworten und gegebenenfalls eine Offerte zu erstellen. Die E-Mails werden in einem Postfach bei Microsoft 365, bezogen über Hostfactory SA (Microsoft Ireland Operations Ltd., Datenspeicherung in Rechenzentren in der Schweiz) gespeichert. Wir bewahren die Korrespondenz so lange auf, wie es für die Anfrage und gesetzliche Aufbewahrungspflichten nötig ist.</p>
 
-    <h2>5. Keine Cookies, kein Tracking</h2>
-    <p>Diese Website setzt keine Cookies, nutzt keinen lokalen Speicher des Browsers und bindet keine Inhalte von Dritten ein (keine externen Schriften, Karten, Videos, Social-Media-Knöpfe oder Analysedienste).</p>
+    <h2>5. Keine Cookies, anonyme Besucherzählung</h2>
+    <p>Diese Website setzt keine Cookies, nutzt keinen lokalen Speicher des Browsers und bindet keine Inhalte von Dritten ein (keine externen Schriften, Karten, Videos oder Social-Media-Knöpfe).</p>
+    <p>Um zu sehen, wie die Website genutzt wird, zählen wir Besuche mit <strong>GoatCounter</strong>, einem Dienst von Martin Tournoij (Irland), betrieben auf Servern der Hetzner Online GmbH in Deutschland und Finnland. Ihr Browser übermittelt dabei die aufgerufene Seite, die Domain der verweisenden Website oder ein Kürzel aus dem Link (z. B. von einem Flyer), die Bildschirmbreite, welche Abschnitte der Startseite angezeigt werden und ob ein E-Mail-Link angeklickt wird. Wie bei jeder Verbindung sieht der Dienst zudem IP-Adresse, Browser, Betriebssystem und Sprache.</p>
+    <p>Die IP-Adresse wird laut GoatCounter nicht gespeichert. Sie dient nur dazu, das ungefähre Land oder die Region zu bestimmen und mehrere Aufrufe während höchstens acht Stunden im Arbeitsspeicher als einen Besuch zu erkennen. Wir sehen nur zusammengefasste Zahlen und können Sie nicht identifizieren. Sendet Ihr Browser «Do Not Track» oder «Global Privacy Control», wird nicht gezählt. Weitere Informationen: <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer">Datenschutzangaben von GoatCounter</a>.</p>
 
     <h2>6. Die Software Mouche</h2>
     <p>Diese Erklärung betrifft nur die Website. Die Software Mouche läuft lokal auf einem Gerät des jeweiligen Vereins. Für die dort bearbeiteten Daten der Schützinnen und Schützen ist der Verein verantwortlich. Wir haben darauf keinen Zugriff.</p>
@@ -238,7 +241,7 @@ export default {
     <p>Sie können sich ausserdem beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB), Feldeggweg 1, 3003 Bern, <a href="https://www.edoeb.admin.ch" rel="noopener noreferrer">www.edoeb.admin.ch</a>, beschweren.</p>
 
     <h2>8. Hinweise für Personen in der EU und im EWR</h2>
-    <p>Soweit die DSGVO anwendbar ist, stützen wir die Bearbeitung der Server-Protokolle auf unser berechtigtes Interesse an einem sicheren und stabilen Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO) und die Bearbeitung Ihrer E-Mails auf die Beantwortung Ihrer Anfrage beziehungsweise vorvertragliche Massnahmen (Art. 6 Abs. 1 lit. b und f DSGVO). Ihnen stehen die Rechte nach Art. 15 bis 21 DSGVO zu, namentlich Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Sie können sich bei einer Datenschutz-Aufsichtsbehörde in Ihrem Wohnsitzstaat beschweren.</p>
+    <p>Soweit die DSGVO anwendbar ist, stützen wir die Bearbeitung der Server-Protokolle auf unser berechtigtes Interesse an einem sicheren und stabilen Betrieb der Website, die anonyme Besucherzählung auf unser berechtigtes Interesse an der Verbesserung der Website (je Art. 6 Abs. 1 lit. f DSGVO) und die Bearbeitung Ihrer E-Mails auf die Beantwortung Ihrer Anfrage beziehungsweise vorvertragliche Massnahmen (Art. 6 Abs. 1 lit. b und f DSGVO). Ihnen stehen die Rechte nach Art. 15 bis 21 DSGVO zu, namentlich Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Sie können sich bei einer Datenschutz-Aufsichtsbehörde in Ihrem Wohnsitzstaat beschweren.</p>
 
     <h2>9. Änderungen</h2>
     <p>Wir passen diese Erklärung an, wenn sich die Website oder die Rechtslage ändert. Es gilt die hier veröffentlichte Fassung.</p>
